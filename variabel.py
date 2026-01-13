@@ -1,8 +1,8 @@
-nama = "Eko"
-umur = 35
-tinggi = 170.5
+nama = "Gemma"
+umur = 25
+tinggi = 162.5
 
-nama_depan = "Eko"
+nama_depan = "Gemma"
 
 print(type(nama))
 print(type(umur))
